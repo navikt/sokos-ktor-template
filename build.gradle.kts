@@ -25,7 +25,7 @@ val kotlinLoggingVersion = "3.0.5"
 val kotestVersion = "6.2.7"
 val kotlinxSerializationVersion = "1.13.0"
 val mockOAuth2ServerVersion = "7.0.1"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val swaggerRequestValidatorVersion = "3.0.0"
 
 dependencies {
@@ -68,7 +68,7 @@ dependencies {
 
     // Sårbarhet i avhengigheter
 
-    implementation(platform("io.netty:netty-bom:4.2.21.Final")) {
+    implementation(platform("io.netty:netty-bom:4.2.22.Final")) {
         because("Multiple versions of netty has vulnerable dependencies")
     }
 
@@ -82,7 +82,7 @@ dependencies {
         implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0") {
             because("Multiple versions of jackson-databind has vulnerable dependencies")
         }
-        implementation("org.apache.httpcomponents.client5:httpclient5:5.6.5") {
+        implementation("org.apache.httpcomponents.client5:httpclient5:5.6.6") {
             because("Multiple versions of httpclient5 has vulnerable dependencies")
         }
     }
