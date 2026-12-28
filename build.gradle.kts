@@ -18,11 +18,11 @@ repositories {
 }
 
 val ktorVersion = "3.6.2"
-val logbackVersion = "1.6.8"
+val logbackVersion = "1.6.10"
 val logstashVersion = "9.0"
-val micrometerVersion = "1.18.0"
+val micrometerVersion = "1.18.1"
 val kotlinLoggingVersion = "3.0.5"
-val kotestVersion = "6.2.7"
+val kotestVersion = "6.3.0"
 val kotlinxSerializationVersion = "1.13.0"
 val mockOAuth2ServerVersion = "7.0.1"
 val mockkVersion = "1.14.13"
@@ -82,7 +82,7 @@ dependencies {
         implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1") {
             because("Multiple versions of jackson-databind has vulnerable dependencies")
         }
-        implementation("org.apache.httpcomponents.client5:httpclient5:5.6.6") {
+        implementation("org.apache.httpcomponents.client5:httpclient5:5.7") {
             because("Multiple versions of httpclient5 has vulnerable dependencies")
         }
     }
