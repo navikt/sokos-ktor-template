@@ -24,7 +24,7 @@ val micrometerVersion = "1.18.0"
 val kotlinLoggingVersion = "3.0.5"
 val kotestVersion = "6.2.7"
 val kotlinxSerializationVersion = "1.13.0"
-val mockOAuth2ServerVersion = "7.0.1"
+val mockOAuth2ServerVersion = "8.1.0"
 val mockkVersion = "1.14.13"
 val swaggerRequestValidatorVersion = "3.0.0"
 
